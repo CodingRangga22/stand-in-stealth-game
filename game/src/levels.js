@@ -62,11 +62,11 @@ const SETS = [
     ],
     signs: [
       sign(150, 520, '1. COSTUME FIRST: E AT A RACK'),
-      sign(430, 612, 'WALK IN COSTUME = SAFE', 'good'),
+      sign(262, 556, 'WALK IN COSTUME = SAFE', 'good'),
       sign(430, 648, 'SPRINT OR WRONG PROP = SUSPICIOUS', 'warn'),
       sign(1030, 430, 'RED LIGHT = TAKE', 'warn'),
       sign(1030, 462, 'STAY OUT OF THE FRAME', 'warn'),
-      sign(1128, 196, 'WINGS = EXIT', 'good'),
+      sign(1006, 138, 'WINGS = EXIT', 'good'),
     ],
     backdrop: 'western',
   },
@@ -209,7 +209,7 @@ const SETS = [
     ],
     signs: [
       sign(640, 660, 'THE FRAME IS THE DANGER DURING TAKE', 'warn'),
-      sign(1128, 196, 'WINGS = EXIT', 'good'),
+      sign(1006, 138, 'WINGS = EXIT', 'good'),
     ],
     backdrop: 'lunar',
   },
@@ -351,7 +351,7 @@ const SETS = [
     ],
     signs: [
       sign(640, 660, 'CARPET IS SILENT: THE FRAME IS NOT', 'warn'),
-      sign(1128, 196, 'WINGS = EXIT', 'good'),
+      sign(1006, 138, 'WINGS = EXIT', 'good'),
     ],
     backdrop: 'premiere',
   },

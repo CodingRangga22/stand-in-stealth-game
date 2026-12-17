@@ -43,7 +43,7 @@ function stageShot(name, app) {
     game.pagesTaken = 1;
     game.pages[0].taken = true;
     game.smokeCharges = 2;
-    game.smoke.push({ x: 918, y: 318, radius: 96, secondsLeft: 2.4 });
+    game.smoke.push({ x: 966, y: 330, radius: 96, secondsLeft: 2.4 });
     game.toast = 'TAKE! Smoke blocks the camera view.';
     game.toastTime = 3;
     const director = game.crew.find((member) => member.kind === 'director');
@@ -52,6 +52,8 @@ function stageShot(name, app) {
     director.speech = 'Hold on...';
     director.speechTime = 3;
     director.coneState = 'amber';
+    const petra = game.crew.find((member) => member.name === 'Petra');
+    if (petra) { petra.x = 1064; petra.y = 168; }
     app.screen = 'playing';
     return;
   }
@@ -115,13 +117,23 @@ function stageShot(name, app) {
   rex.coneState = 'amber';
   const ivy = game.crew.find((member) => member.name === 'Ivy');
   ivy.x = 1096;
-  ivy.y = 392;
+  ivy.y = 372;
   ivy.angle = Math.PI;
   ivy.suspicion = 58;
   ivy.state = 'suspicious';
-  ivy.speech = 'Hold on...';
+  ivy.speech = 'Heard sprinting!';
   ivy.speechTime = 3;
   ivy.coneState = 'amber';
+  const theo = game.crew.find((member) => member.name === 'Theo');
+  theo.x = 660;
+  theo.y = 606;
+  theo.angle = -0.6;
+  const june = game.crew.find((member) => member.name === 'June');
+  june.x = 852;
+  june.y = 574;
+  rex.x = 1046;
+  rex.y = 606;
+  rex.angle = -Math.PI / 2;
   rex.suspicion = 0;
   rex.state = 'patrol';
   rex.speech = '';
